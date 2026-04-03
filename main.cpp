@@ -186,14 +186,17 @@ void StudentManager::updateStudent() {
             do {
                 cout << "Enter CAT1 (out of 50): ";
                 cin >> c1;
+                cout<<c1<<endl;
             } while(c1 < 0 || c1 > 50);
             do {
                 cout << "Enter CAT2 (out of 50): ";
                 cin >> c2;
+                cout<<c2<<endl;
             } while(c2 < 0 || c2 > 50);
             do {
                 cout << "Enter FAT (out of 100): ";
                 cin >> f;
+                cout<<f<<endl;
             } while(f < 0 || f > 100);
             s.updateMarks(c1, c2, f);
             cout << "Student updated successfully!\n";
@@ -212,6 +215,7 @@ void StudentManager::deleteStudent() {
             char confirm;
             cout << "Are you sure you want to delete? (y/n): ";
             cin >> confirm;
+            cout<<confirm<<endl;
             if(confirm == 'y' || confirm == 'Y') {
                 students.erase(students.begin() + i);
                 cout << "Student deleted successfully!\n";
@@ -310,6 +314,7 @@ int main() {
         cout << "\n9. Exit";
         cout << "\nEnter choice: ";
         cin >> choice;
+        cout<<choice<<endl;
         if(cin.fail()) {
             cin.clear();
             cin.ignore(1000, '\n');
